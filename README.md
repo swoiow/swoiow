@@ -22,10 +22,10 @@ pip install -i https://pip.pylab.me <package>
 <!-- PROFILE_METRICS:CARDS:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-mobile-dark.svg?v=4bcf755fc156" />
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-mobile-light.svg?v=6665ffa245db" />
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-desktop-dark.svg?v=4313e93bbb9b" />
-    <img src="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-desktop-light.svg?v=bd6215468cbb" width="100%" alt="Repository metadata dashboard: overview, languages, source or freshness, and public/private visibility" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-mobile-dark.svg?v=423f33aed921" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-mobile-light.svg?v=e88a41fcb9f1" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-desktop-dark.svg?v=f81f1c9a717d" />
+    <img src="https://raw.githubusercontent.com/swoiow/swoiow/main/assets/metrics/dashboard-desktop-light.svg?v=c545d0261d05" width="100%" alt="Repository metadata dashboard: overview, languages, source or freshness, and public/private visibility" />
   </picture>
 </p>
 <!-- PROFILE_METRICS:CARDS:END -->
